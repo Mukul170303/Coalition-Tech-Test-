@@ -1,0 +1,44 @@
+.table-container {
+  overflow-y: auto;
+  max-height: 250px;
+}
+
+.diagnostic-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.diagnostic-table th {
+  background-color: var(--bg-color);
+  padding: 16px;
+  text-align: left;
+  font-weight: 700;
+  color: var(--text-primary);
+  position: sticky;
+  top: 0;
+}
+
+.diagnostic-table th:first-child {
+  border-top-left-radius: 24px;
+  border-bottom-left-radius: 24px;
+}
+
+.diagnostic-table th:last-child {
+  border-top-right-radius: 24px;
+  border-bottom-right-radius: 24px;
+}
+
+.diagnostic-table td {
+  padding: 16px;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-primary);
+  font-size: 14px;
+}
+
+.diagnostic-table tr:last-child td {
+  border-bottom: none;
+}
+
+.w-30 { width: 30%; }
+.w-50 { width: 50%; }
+.w-20 { width: 20%; }

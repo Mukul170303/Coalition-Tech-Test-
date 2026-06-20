@@ -1,0 +1,134 @@
+.chart-container-bg {
+  background-color: #F4F0FE;
+  border-radius: 12px;
+  padding: 16px 24px;
+  margin-bottom: 24px;
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.chart-header h3 {
+  font-size: 18px;
+  margin: 0;
+  font-weight: 700;
+}
+
+.date-filter {
+  font-size: 14px;
+  cursor: pointer;
+  color: var(--text-secondary);
+}
+
+.chart-content {
+  display: flex;
+  gap: 24px;
+}
+
+.chart-wrapper {
+  flex: 1;
+  height: 250px;
+}
+
+.chart-stats {
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-top: 20px;
+}
+
+.stat-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+}
+
+.dot.pink { background-color: var(--chart-pink); }
+.dot.purple { background-color: var(--chart-purple); }
+
+.stat-value {
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.stat-status {
+  font-size: 14px;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.divider {
+  height: 1px;
+  background-color: #CBC8D4;
+  margin: 16px 0;
+}
+
+.metrics-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.metric-card {
+  padding: 16px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+.bg-blue { background-color: #E0F3FA; }
+.bg-red { background-color: #FFE6E9; }
+.bg-pink { background-color: #FFE6F1; }
+
+.metric-icon-wrapper {
+  width: 96px;
+  height: 96px;
+  margin-bottom: 16px;
+  border-radius: 50%;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.metric-title {
+  font-weight: 500;
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.metric-val {
+  font-weight: 800;
+  font-size: 30px;
+  margin-bottom: 16px;
+}
+
+.metric-stat {
+  font-size: 14px;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}

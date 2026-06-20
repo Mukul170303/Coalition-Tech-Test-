@@ -1,0 +1,20 @@
+.main-column {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  overflow-y: auto;
+}
+
+.right-column {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  overflow-y: auto;
+}
+
+/* Base styles for sub components */
+.panel-header {
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 24px;
+}
